@@ -168,3 +168,4 @@ npm run build
 - **Server-side issuing & signed results**: join live warehouse/courier data server-side and sign exported results with an asymmetric key the reviewer never holds.
 - **Operations metrics dashboard**: track confirmed-case rate per review, reviewer minutes per case, wrongly flagged customer complaints, and flag rates across regions and categories for fairness monitoring.
 - **Rich evidence & workflow controls**: return inspection photos, live lead dashboard, mid-day case reassignment, and an audited rules configuration editor.
+

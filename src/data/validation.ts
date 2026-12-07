@@ -198,3 +198,4 @@ export function validateOutputResultsFile(raw: unknown): {
   }
   return { valid: true, data: file as OutputResultsFile };
 }
+

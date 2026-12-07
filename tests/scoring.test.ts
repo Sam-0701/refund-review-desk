@@ -199,3 +199,4 @@ describe('synthetic data generator and ranking quality', () => {
     expect(serialized).not.toContain('Nilgiri Hostel');
   });
 });
+

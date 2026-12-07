@@ -31,3 +31,4 @@ export function generatePassphrase(): string {
 export function normalizePassphrase(input: string): string {
   return input.trim();
 }
+

@@ -136,3 +136,4 @@ export function CaseCard({ caseItem }: CaseCardProps) {
     </article>
   );
 }
+

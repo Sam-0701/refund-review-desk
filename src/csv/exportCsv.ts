@@ -42,3 +42,4 @@ export function resultsToCsv(results: OutputResultsFile): string {
   }
   return lines.join('\r\n') + '\r\n';
 }
+

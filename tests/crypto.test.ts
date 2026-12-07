@@ -147,3 +147,4 @@ describe('passphrase generator', () => {
     expect(seen.size).toBe(500);
   });
 });
+

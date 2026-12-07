@@ -185,3 +185,4 @@ export async function clearAllSavedSessions(): Promise<void> {
     db.close();
   }
 }
+

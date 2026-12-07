@@ -58,3 +58,4 @@ export function isValidEnvelopeShape(value: unknown): value is EncryptedEnvelope
     obj.ct.length > 0
   );
 }
+

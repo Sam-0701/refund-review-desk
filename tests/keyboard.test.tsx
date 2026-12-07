@@ -83,3 +83,4 @@ describe('CaseCard and keyboard navigation', () => {
     expect(screen.getByTestId('counter')).toHaveTextContent('Case 1 of 10');
   });
 });
+

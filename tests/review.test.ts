@@ -105,3 +105,4 @@ describe('encrypted IndexedDB autosave', () => {
     expect(await getSavedSession(hashA)).toBeNull();
   });
 });
+

@@ -45,3 +45,4 @@ export const DEFAULT_SCORING_CONFIG: ScoringConfig = {
     books: 0.05,
   },
 };
+

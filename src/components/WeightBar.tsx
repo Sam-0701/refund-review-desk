@@ -60,3 +60,4 @@ export function WeightBar({ dispatchWeightG, returnedWeightG }: WeightBarProps) 
     </section>
   );
 }
+

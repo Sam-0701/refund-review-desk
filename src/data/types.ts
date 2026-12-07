@@ -101,3 +101,4 @@ export interface OutputResultsFile {
   meta: OutputResultsMeta;
   rows: OutputRow[];
 }
+

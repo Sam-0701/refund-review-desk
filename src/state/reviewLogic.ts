@@ -137,3 +137,4 @@ export function getFailureDelayMs(failureCount: number): number {
   // After 3 failures: 1s, 2s, 4s, capped at 8s
   return Math.min(8000, 1000 * 2 ** (failureCount - 3));
 }
+

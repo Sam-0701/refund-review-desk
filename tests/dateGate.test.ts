@@ -54,3 +54,4 @@ describe('IST date gate and midnight grace rule', () => {
     expect(resAfternoon.allowed).toBe(false);
   });
 });
+
